@@ -61,6 +61,7 @@ instead of a 10 m square. Sun Sweep sets up either way, and uses the
 outline once House Structure has found the building at your home position.
 Sun Sweep does not call OpenStreetMap itself.
 
+<!-- ha-marketplace:exclude-start -->
 [![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=minchinweb&repository=ha-sunsweep-card&category=integration)
 
 1. Click the button above. It opens this repository in the Marketplace
@@ -87,6 +88,7 @@ on the same device. The card reads `sensor.sun_sweep`.
    open. While you add or edit the card, a note says when it is drawing the
    plain square because House Structure is missing or has not found your
    building yet. The note is hidden on the live dashboard.
+<!-- ha-marketplace:exclude-end -->
 
 Setting up the card, and what each toggle does, is in
 [the configuration page](docs/configuration.md). That is the page Home
